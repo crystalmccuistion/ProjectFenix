@@ -6,6 +6,7 @@
 #include "AbilitySystemComponent.h"
 #include "Components/CapsuleComponent.h"
 #include "GameFramework/CharacterMovementComponent.h"
+#include "ProjectFenix/AttributeSets/UniversalAttributeSet.h"
 
 // Sets default values
 AFenixCharacterBase::AFenixCharacterBase()
@@ -32,6 +33,9 @@ AFenixCharacterBase::AFenixCharacterBase()
 	GetCharacterMovement()->MaxWalkSpeed = 390.0f;
 	GetCharacterMovement()->BrakingDecelerationWalking = 2000.0f;
 	GetCharacterMovement()->BrakingDecelerationFalling = 1500.0f;
+	
+	// Add the universal attribute set
+	UniversalAttributeSet = CreateDefaultSubobject<UUniversalAttributeSet>(TEXT("UniversalAttributeSet"));
 
 }
 
